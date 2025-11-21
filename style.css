@@ -1,0 +1,193 @@
+*{
+    margin: 0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+nav{
+    background-image: url(https://wallpapercave.com/wp/wp9919563.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 700px;
+    padding: 20px 120px;
+    text-decoration-line: none;
+    background-color: black;
+}
+nav .a1:hover{
+    background-color: antiquewhite;
+    color: black;
+}
+nav .a1{
+    padding: 10px 20px;
+    text-decoration-line: none;
+    color: burlywood;
+    background-color:black;
+}
+nav .navp1{
+    background-color:black;
+    color: white;
+    width: 443px;
+    margin-top: 350px;
+    margin: auto;
+    font-size: 30px;
+    letter-spacing: 10px;
+
+    /* text-align: center; */
+}
+main{
+    text-align: center;
+
+}
+main .mainc1{
+    text-align: center;
+    font-size: 28px;
+}
+main .mainp1{
+    /* border: 2px solid; */
+    width: 700px;
+    text-align: center;
+    margin: auto;
+
+}
+/* .section1{
+
+} */
+aside{
+    /* text-align: center; */
+}
+aside .mainb1{
+    margin-left: 150px;
+    height: 300px;
+    width: 300px;
+    color: rgb(148, 141, 141);
+}
+aside .asidep1{
+    /* border: 2px solid; */
+    width: 500px;
+    margin-left: 600px;
+    margin-top: -290px;
+    font-size: 19px;
+    line-height: 25px;
+    color: rgb(156, 145, 145);
+}
+aside .aside1{
+    color: rgb(145, 137, 137);
+    text-align: center;
+    /* margin: auto; */
+}
+.section2 .sectionp2{
+    /* text-align: center; */
+    margin-left: 50px;
+    letter-spacing: 10px;
+    /* text-align: center; */
+    margin-left: 200px;
+}
+.section2 .sec2{
+    /* border: 2px solid; */
+    height: 28px;
+    margin-left: 200px;
+    width: 600px;
+    background-color: black;
+    /* background-color: ; */
+}
+.divclass1{
+    margin-left: 350px;
+}
+.div1{
+    letter-spacing: 10px;
+    margin-left: 350px;
+    color: darkgray;
+}
+
+.div2{
+    width: 50%;
+    height: 30px;
+    background-color: aliceblue;
+    margin-left: 350px;
+}
+.div3{
+    width: 500px;;
+    height: 30px;
+    text-align: center;
+    background-color:rgb(126, 118, 118);
+    /* margin-left: 200px; */
+
+}
+/* .div11{
+    margin-left: 200px;
+    letter-spacing: 10px;
+
+} */
+ .div31{
+    width: 400px;;
+    height: 30px;
+    text-align: center;
+    background-color:rgb(126, 118, 118);
+    /* margin-left: 200px; */
+
+}
+ .div32{
+    width: 300px;;
+    height: 30px;
+    text-align: center;
+    background-color:rgb(126, 118, 118);
+    /* margin-left: 200px; */
+
+}
+.sect12{
+    border: 2px solid;
+    /* text-align: center; */
+    /* height: 200px;
+    width: 900px; */
+    /* background-color: ; */
+    background-color:rgb(126, 118, 118);
+}
+.set1{
+    margin-left: 100px;
+    /* margin-bottom: -350px; */
+    margin-top: -200px;
+}
+.set2{
+    margin-left: 300px;
+    /* margin-bottom: 50px; */
+    margin-top: -400px;
+}
+
+.set3{
+    margin-left: 500px;
+    /* margin-bottom: 50px; */
+    margin-top: 500px;
+}
+.set4{
+    margin-left: 700px;
+    /* margin-bottom: 50px; */
+    margin-top: -600px;
+}
+.div4{
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.z7GSTlAn2gm6ND89HC136QHaEK?pid=Api&P=0&h=180);
+    height: 400px; 
+    /* width: 700px; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: auto;
+    /* background-color: rgb(154, 144, 144); */
+
+}
+.bold1{
+    letter-spacing: 25px;
+    font-size: 30px;
+    /* margin-top: -500px;
+    margin: auto; */
+    color: aliceblue;
+    text-align: center;
+
+}
+/* .as01 .as1{
+    height: 350px;
+    width:350px;
+} */
+#d1{
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.YrK9X25lfDBM8QBJROSKXgHaEJ?pid=Api&P=0&h=180);
+    height: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
